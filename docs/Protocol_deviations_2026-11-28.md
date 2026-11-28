@@ -1,6 +1,6 @@
 # Deviations from the protocol, post-hoc choices and open points — for the manuscript and the PROSPERO update
 
-Written 28 Nov 2026 (CF 15:55: "现在是否可以Wrap up并开始成文了？"), when the review was frozen for writing (`analysis/FREEZE_for_writing_2026-11-28.csv`). Compiled for the manuscript; section D (open points for the guarantor) is not part of this copy. It compiles what the project files record; each item names its source. Registered protocol: v1.4 (11 Nov 2026; PROSPERO version 1.4). Nothing here has been sent to PROSPERO. Updated the same day at 19:39 with CF's answers of 19:16 (section D) and the rerun in R 4.5.2 (B9).
+Written 28 Nov 2026 (CF 15:55: "现在是否可以Wrap up并开始成文了？"), when the review was frozen for writing (`analysis/FREEZE_for_writing_2026-11-28.csv`). Compiled for the manuscript; section D (open points for the guarantor) is not part of this copy. It compiles what the project files record; each item names its source. Registered protocol: v1.4 (11 Nov 2026; PROSPERO version 1.4). Sections B and C are summarised in the revision note of PROSPERO version 1.5 (published 28 Nov 2026, 12:07 UTC). Updated the same day at 19:39 with CF's answers of 19:16 (section D) and the rerun in R 4.5.2 (B9).
 
 ## A. Deviations already declared in PROSPERO (v1.2–v1.4) and in protocol v1.4 §10
 
@@ -15,7 +15,7 @@ To be reported in the Methods as they stand (protocol §10 gives dates and numbe
 7. **Analysis specifications written after a planning readout** (5 Nov 2026): incidence by definition level, zero-event strata, an exploratory combined non-cortisol estimate; diagnostic accuracy descriptive (v1.4 §7.2, §7.6).
 8. **Risk of bias by tier:** one human check of the LLM draft for studies in descriptive tables only (v1.4).
 
-## B. Deviations since v1.4 — not yet in PROSPERO
+## B. Deviations since v1.4 — declared in PROSPERO v1.5 (28 Nov 2026)
 
 1. **Author queries:** only the first round was sent (5 Nov 2026, 11 queries about 13 studies). The reminders at 14 and 28 days (§6) were not sent: CF decided on 17 Nov 2026 to send no more queries or reminders. Replies received before the data lock were used. (`00_待办清单.md` §三.)
 2. **Risk of bias, studies in pooled analyses (183 cohorts, 134 studies):** GD and NL each rated with AI assistance and their own review, not independently with the LLM's judgements as suggestions only (§6; both confirmed, 26 Nov 2026). Agreement 75.8 % of 2,434 judgements; Hoy overall 77.9 % (κ 0.42). CF arbitrated the 44 overall disagreements (Claude's suggestion in 43); the 544 item-level disagreements take the more severe rating (CF, 26 Nov 2026). The six cohorts of five Chinese full texts that the reviewers could not read were re-rated on readable copies, also with AI assistance. (`analysis/ANALYSIS_LOG_2026-11-25.md`, 26 Nov.)
