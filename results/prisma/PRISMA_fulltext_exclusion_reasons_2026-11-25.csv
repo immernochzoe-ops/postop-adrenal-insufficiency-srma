@@ -1,0 +1,66 @@
+stream,step,reason,label,n
+A. Databases (7-8 Sep 2026 search),"stage-1 records (closed 17 Oct 2026; the 12 registrations among them assessed on the registration, 28 Nov 2026)",E1,not adrenalectomy,7
+A. Databases (7-8 Sep 2026 search),"stage-1 records (closed 17 Oct 2026; the 12 registrations among them assessed on the registration, 28 Nov 2026)",E2,"bilateral only, or unilateral results not separable (< 80 %)",41
+A. Databases (7-8 Sep 2026 search),"stage-1 records (closed 17 Oct 2026; the 12 registrations among them assessed on the registration, 28 Nov 2026)",E3,"carcinoma, ACTH-dependent or other excluded cause only",1
+A. Databases (7-8 Sep 2026 search),"stage-1 records (closed 17 Oct 2026; the 12 registrations among them assessed on the registration, 28 Nov 2026)",E4,"no adrenal-insufficiency, HPA, replacement, test or crisis outcome",509
+A. Databases (7-8 Sep 2026 search),"stage-1 records (closed 17 Oct 2026; the 12 registrations among them assessed on the registration, 28 Nov 2026)",E5,"no defined denominator (case report, series < 10, review, editorial, letter)",145
+A. Databases (7-8 Sep 2026 search),"stage-1 records (closed 17 Oct 2026; the 12 registrations among them assessed on the registration, 28 Nov 2026)",E6,children or pregnancy only,1
+A. Databases (7-8 Sep 2026 search),"stage-1 records (closed 17 Oct 2026; the 12 registrations among them assessed on the registration, 28 Nov 2026)",E8,other report of an included study (linked; counted once),39
+A. Databases (7-8 Sep 2026 search),"stage-1 records (closed 17 Oct 2026; the 12 registrations among them assessed on the registration, 28 Nov 2026)",E9,conference abstract without numbers,4
+A. Databases (7-8 Sep 2026 search),audit-extension records (closed 5 Nov 2026),E2,"bilateral only, or unilateral results not separable (< 80 %)",1
+A. Databases (7-8 Sep 2026 search),audit-extension records (closed 5 Nov 2026),E4,"no adrenal-insufficiency, HPA, replacement, test or crisis outcome",79
+A. Databases (7-8 Sep 2026 search),audit-extension records (closed 5 Nov 2026),E5,"no defined denominator (case report, series < 10, review, editorial, letter)",19
+A. Databases (7-8 Sep 2026 search),audit-extension records (closed 5 Nov 2026),E8,other report of an included study (linked; counted once),1
+A. Databases (7-8 Sep 2026 search),calibration batch (records kept at the stage-1 calibration; closed 23 Nov 2026),E1,not adrenalectomy,1
+A. Databases (7-8 Sep 2026 search),calibration batch (records kept at the stage-1 calibration; closed 23 Nov 2026),E2,"bilateral only, or unilateral results not separable (< 80 %)",4
+A. Databases (7-8 Sep 2026 search),calibration batch (records kept at the stage-1 calibration; closed 23 Nov 2026),E4,"no adrenal-insufficiency, HPA, replacement, test or crisis outcome",6
+A. Databases (7-8 Sep 2026 search),calibration batch (records kept at the stage-1 calibration; closed 23 Nov 2026),E5,"no defined denominator (case report, series < 10, review, editorial, letter)",4
+A. Databases (7-8 Sep 2026 search),calibration batch (records kept at the stage-1 calibration; closed 23 Nov 2026),E8,other report of an included study (linked; counted once),4
+"B. Databases and registers (update search, 20 Nov 2026)",update-search records (closed 22 Nov 2026),E1,not adrenalectomy,1
+"B. Databases and registers (update search, 20 Nov 2026)",update-search records (closed 22 Nov 2026),E3,"carcinoma, ACTH-dependent or other excluded cause only",1
+"B. Databases and registers (update search, 20 Nov 2026)",update-search records (closed 22 Nov 2026),E4,"no adrenal-insufficiency, HPA, replacement, test or crisis outcome",18
+"B. Databases and registers (update search, 20 Nov 2026)",update-search records (closed 22 Nov 2026),E5,"no defined denominator (case report, series < 10, review, editorial, letter)",1
+"B. Databases and registers (update search, 20 Nov 2026)",update-search records (closed 22 Nov 2026),E8,other report of an included study (linked; counted once),4
+"B. Databases and registers (update search, 20 Nov 2026)",update-search records from the audit extension (closed 24 Nov 2026),E4,"no adrenal-insufficiency, HPA, replacement, test or crisis outcome",1
+"C. Other methods (citation searching, Google Scholar, studies cited by update-search records)",citation-searching records (closed 22 Nov 2026),E1,not adrenalectomy,1
+"C. Other methods (citation searching, Google Scholar, studies cited by update-search records)",citation-searching records (closed 22 Nov 2026),E2,"bilateral only, or unilateral results not separable (< 80 %)",3
+"C. Other methods (citation searching, Google Scholar, studies cited by update-search records)",citation-searching records (closed 22 Nov 2026),E4,"no adrenal-insufficiency, HPA, replacement, test or crisis outcome",41
+"C. Other methods (citation searching, Google Scholar, studies cited by update-search records)",citation-searching records (closed 22 Nov 2026),E5,"no defined denominator (case report, series < 10, review, editorial, letter)",12
+"C. Other methods (citation searching, Google Scholar, studies cited by update-search records)",citation-searching records (closed 22 Nov 2026),E8,other report of an included study (linked; counted once),5
+"C. Other methods (citation searching, Google Scholar, studies cited by update-search records)",citation-searching records from the audit extension (closed 24 Nov 2026),E2,"bilateral only, or unilateral results not separable (< 80 %)",2
+"C. Other methods (citation searching, Google Scholar, studies cited by update-search records)",citation-searching records from the audit extension (closed 24 Nov 2026),E4,"no adrenal-insufficiency, HPA, replacement, test or crisis outcome",25
+"C. Other methods (citation searching, Google Scholar, studies cited by update-search records)",citation-searching records from the audit extension (closed 24 Nov 2026),E5,"no defined denominator (case report, series < 10, review, editorial, letter)",4
+"C. Other methods (citation searching, Google Scholar, studies cited by update-search records)",citation-searching records from the audit extension (closed 24 Nov 2026),E8,other report of an included study (linked; counted once),1
+"C. Other methods (citation searching, Google Scholar, studies cited by update-search records)",Google Scholar records (closed 22 Nov 2026),E5,"no defined denominator (case report, series < 10, review, editorial, letter)",1
+"C. Other methods (citation searching, Google Scholar, studies cited by update-search records)",Google Scholar records (closed 22 Nov 2026),E8,other report of an included study (linked; counted once),1
+"C. Other methods (citation searching, Google Scholar, studies cited by update-search records)",studies cited by update-search records (closed 25 Nov 2026),E4,"no adrenal-insufficiency, HPA, replacement, test or crisis outcome",1
+D. Trial registers searched again without a date limit (28 Nov 2026),registrations kept at stage 1 (closed 28 Nov 2026),E4,"no adrenal-insufficiency, HPA, replacement, test or crisis outcome",7
+D. Trial registers searched again without a date limit (28 Nov 2026),registrations kept at stage 1 (closed 28 Nov 2026),E8,other report of an included study (linked; counted once),1
+A. Databases (7-8 Sep 2026 search),all steps of this stream,E1,not adrenalectomy,8
+A. Databases (7-8 Sep 2026 search),all steps of this stream,E2,"bilateral only, or unilateral results not separable (< 80 %)",46
+A. Databases (7-8 Sep 2026 search),all steps of this stream,E3,"carcinoma, ACTH-dependent or other excluded cause only",1
+A. Databases (7-8 Sep 2026 search),all steps of this stream,E4,"no adrenal-insufficiency, HPA, replacement, test or crisis outcome",594
+A. Databases (7-8 Sep 2026 search),all steps of this stream,E5,"no defined denominator (case report, series < 10, review, editorial, letter)",168
+A. Databases (7-8 Sep 2026 search),all steps of this stream,E6,children or pregnancy only,1
+A. Databases (7-8 Sep 2026 search),all steps of this stream,E8,other report of an included study (linked; counted once),44
+A. Databases (7-8 Sep 2026 search),all steps of this stream,E9,conference abstract without numbers,4
+"B. Databases and registers (update search, 20 Nov 2026)",all steps of this stream,E1,not adrenalectomy,1
+"B. Databases and registers (update search, 20 Nov 2026)",all steps of this stream,E3,"carcinoma, ACTH-dependent or other excluded cause only",1
+"B. Databases and registers (update search, 20 Nov 2026)",all steps of this stream,E4,"no adrenal-insufficiency, HPA, replacement, test or crisis outcome",19
+"B. Databases and registers (update search, 20 Nov 2026)",all steps of this stream,E5,"no defined denominator (case report, series < 10, review, editorial, letter)",1
+"B. Databases and registers (update search, 20 Nov 2026)",all steps of this stream,E8,other report of an included study (linked; counted once),4
+"C. Other methods (citation searching, Google Scholar, studies cited by update-search records)",all steps of this stream,E1,not adrenalectomy,1
+"C. Other methods (citation searching, Google Scholar, studies cited by update-search records)",all steps of this stream,E2,"bilateral only, or unilateral results not separable (< 80 %)",5
+"C. Other methods (citation searching, Google Scholar, studies cited by update-search records)",all steps of this stream,E4,"no adrenal-insufficiency, HPA, replacement, test or crisis outcome",67
+"C. Other methods (citation searching, Google Scholar, studies cited by update-search records)",all steps of this stream,E5,"no defined denominator (case report, series < 10, review, editorial, letter)",17
+"C. Other methods (citation searching, Google Scholar, studies cited by update-search records)",all steps of this stream,E8,other report of an included study (linked; counted once),7
+D. Trial registers searched again without a date limit (28 Nov 2026),all steps of this stream,E4,"no adrenal-insufficiency, HPA, replacement, test or crisis outcome",7
+D. Trial registers searched again without a date limit (28 Nov 2026),all steps of this stream,E8,other report of an included study (linked; counted once),1
+ALL,all streams,E1,not adrenalectomy,10
+ALL,all streams,E2,"bilateral only, or unilateral results not separable (< 80 %)",51
+ALL,all streams,E3,"carcinoma, ACTH-dependent or other excluded cause only",2
+ALL,all streams,E4,"no adrenal-insufficiency, HPA, replacement, test or crisis outcome",687
+ALL,all streams,E5,"no defined denominator (case report, series < 10, review, editorial, letter)",186
+ALL,all streams,E6,children or pregnancy only,1
+ALL,all streams,E8,other report of an included study (linked; counted once),56
+ALL,all streams,E9,conference abstract without numbers,4
