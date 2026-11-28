@@ -1,0 +1,15 @@
+curve_id,cohort_id,stratum,n,total_events,trisk,nrisk,source,method,note,published_km_median
+Chacko_2026_MACS,Chacko_2026_MACS,MACS,99,,0;5;10;15;20;25;30;35,99;36;18;10;5;2;2;2,"Chacko 2026 Fig 2A (red, MACS); cumulative recovery, number at risk printed",traced (colour),,3.9
+Chacko_2026_CS,Chacko_2026_CS,CS,28,,0;5;10;15;20;25;30;35,28;24;17;8;7;6;2;2,"Chacko 2026 Fig 2B (orange, ACTH-independent); number at risk printed",traced (colour),,14.8
+Ahn_2021_CS,Ahn_2021_CS,CS,973,820,0;12;24;36;48;60;72;84;96;108;120,973;424;193;114;82;70;55;43;38;27;17,Ahn 2021 Fig 4B; proportion continuing GC; number at risk and events printed,traced (dark line),30 events at month 0 in the risk table,10.1
+Lee_2026_MACS,Lee_2026_MACS,MACS,139,103,,,Lee 2026 Fig 2 (solid); continuing GC; 103/139 recovered (text),"traced (dark line, censor marks skipped)",published KM median 8.2,8.2
+Lee_2026_CS,Lee_2026_CS,CS,280,222,,,Lee 2026 Fig 2 (dashed); 222/280 recovered (text),traced (dark line; MACS curve and median reference lines masked),published KM median 14.8,14.8
+Hamidi_2026_MACS,Hamidi_2026_MACS,MACS,153,108,,,"Hamidi 2026 Fig 6A (blue, overall); AI probability; 108/153 recovered (text)",traced (colour),figure downloaded from PMC (CF 21:36),3.9
+Aggarwal_2026_MACS_unilat_DSTle5,Aggarwal_2026_MACS_unilat,MACS,38,,,,"Aggarwal 2026 Fig 2 (red, DST <= 5); remaining on taper; n = 84 - 46",traced (colour; gaps under the blue curve filled),n derived: 46 of the 84 with DST > 5 (text),
+Aggarwal_2026_MACS_unilat_DSTgt5,Aggarwal_2026_MACS_unilat,MACS,46,,,,"Aggarwal 2026 Fig 2 (blue, DST > 5); n = 46 (text)",traced (colour),,
+Hurtado_2018_CS_moderate,Hurtado_2018_CS,CS,24,24,,,"Hurtado 2018 Fig 1B (moderate CS, dark grey); cumulative resolution",traced (grey; severe curve masked),curve reaches 100 %: all 24 recovered,2.8
+Hurtado_2018_CS_severe,Hurtado_2018_CS,CS,27,,,,"Hurtado 2018 Fig 1B (severe CS, black)","traced (black; truncated at its last point, 36 months)",,11.4
+Kim_2016_CS,Kim_2016_CS,CS,10,8,,,"Kim 2016 Fig 1 (overt CS, solid; integer months)",exact from step heights and censor marks,figure downloaded from PMC (CF 21:36),
+Kim_2016_MACS,Kim_2016_MACS,MACS,26,26,,,"Kim 2016 Fig 1 (subclinical CS, dashed; integer months)",exact from step heights,7 recovered at discharge (time 0) set to 0.25 months,
+Berr_2015_CS_UA,Berr_2015_CS_UA,CS,22,10,,,"Berr 2015 Fig 3 (unilateral disease, group 2); vector graphics in the PDF",exact from the vector paths and censor marks,years x 12,
+Heinrich_2019_PA,Heinrich_2019_PA,PA,17,12,,,Heinrich 2019 Fig 2a (all patients),exact from step heights and censor marks,days / 30.44; KM median 340 days reproduced,11.17

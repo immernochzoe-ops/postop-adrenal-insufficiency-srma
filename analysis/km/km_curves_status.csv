@@ -1,0 +1,27 @@
+cohort_id,stratum,n_ai,status,reason_or_source
+BaracNekic_2026_CS,CS,20,not used,"the adrenal curve contains only the patients with an observed recovery (it reaches 0 although some never recovered; 16 patients in the curve, n_ai = 20): not a Kaplan–Meier estimate of the AI cohort"
+Heinrich_2019_PA,PA,17,used,"Fig 2a (all 17 patients), exact reconstruction; the two subgroup rows (13, 4) are subsets and are not used"
+Heinrich_2019_PA,PA,13,not used,subgroup row (the whole-cohort curve is used)
+Heinrich_2019_PA,PA,4,not used,subgroup row (the whole-cohort curve is used)
+Hamidi_2026_MACS,MACS,153,used,"Fig 6A, overall curve (figure downloaded from PMC on CF's permission, 25 Nov 2026 21:36)"
+Lee_2026_MACS,MACS,139,used,"Fig 2, solid curve"
+Lee_2026_CS,CS,280,used,"Fig 2, dashed curve"
+Kim_2016_UNASSIGNABLE,UNASSIGNABLE,36,not used,"mixed-indication parent; its two subsets (CS, MACS) have separate curves"
+Kim_2016_CS,CS,10,used,"Fig 1, overt CS (figure downloaded from PMC), exact reconstruction"
+Kim_2016_MACS,MACS,26,used,"Fig 1, subclinical CS (figure downloaded from PMC), exact reconstruction"
+Aggarwal_2026_MACS_unilat,MACS,84,used,"Fig 2, the two DST groups (38 + 46) together"
+Kozen_2025_UNASSIGNABLE,UNASSIGNABLE,25,not used,mixed-indication cohort (stratum models only)
+Chacko_2026_MACS,MACS,99,used,"Fig 2A, MACS (number at risk printed)"
+Chacko_2026_CS,CS,28,used,"Fig 2B, ACTH-independent CS (number at risk printed)"
+VandeVen_2025_CS,UNASSIGNABLE,35,not used,stratum UNASSIGNABLE in the lock
+Osswald_2019_CS,CS,38,not used,the published Kaplan–Meier curve (Fig 1) is for the PBMAH patients only; no curve for this cohort
+Osswald_2019_CS_PBMAH,CS,11,not used,PBMAH: not pooled (§3.1)
+Hurtado_2018_UNASSIGNABLE,UNASSIGNABLE,81,not used,mixed-indication cohort; the CS curves (moderate + severe) are used
+Hurtado_2018_UNASSIGNABLE,UNASSIGNABLE,NA,not used,subgroup row of the mixed-indication cohort
+Hurtado_2018_UNASSIGNABLE,UNASSIGNABLE,NA,not used,subgroup row of the mixed-indication cohort
+Hurtado_2018_UNASSIGNABLE,UNASSIGNABLE,NA,not used,subgroup row of the mixed-indication cohort
+Hurtado_2018_UNASSIGNABLE_MACE,UNASSIGNABLE,30,not used,stratum UNASSIGNABLE in the lock
+Hurtado_2018_CS,CS,24,used,"Fig 1B, moderate (24) and severe (27) CS curves together"
+Hurtado_2018_CS,CS,27,used,"Fig 1B, moderate (24) and severe (27) CS curves together"
+Berr_2015_CS_UA,CS,22,used,"Fig 3, group 2 (unilateral adenoma, n = 22), exact reconstruction from the PDF's vector graphics"
+Ahn_2021_CS,CS,973,used,"Fig 4B (proportion continuing glucocorticoid; number at risk printed); Fig 2 is overall survival, not used"
