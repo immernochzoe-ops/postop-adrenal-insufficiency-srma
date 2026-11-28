@@ -1,0 +1,83 @@
+# Light-pass extraction (class C/D) — Postop AI MA (PROSPERO CRD420261500083) — task file v4, 14 Nov 2026
+
+Form: `04_Extraction_form_v1.2.xlsx`. Coding rules: `EXTRACT_TASK_v8_2026-11-14.md` (D1–D24 and the batch rules R1–R54). Read it completely first: every rule there applies here too, and only the scope is smaller.
+
+This file replaces v3 (13 Nov 2026), which light-pass batch 2 used. Changes in v4: the rules are those of task file v8 (batch-5 rules R47–R53 and the light-pass rule R54, CF 14 Nov 2026); the list of rules that matter most adds R47, R48, R51, R52 and R54. (v3 had added R39, R40, R46 and the "CHECK:" tag to v2; v2 replaced v1 of 5 Nov 2026, which no batch used.)
+
+## Why a light pass
+
+The feasibility probe of 21 Oct 2026 read every Include and classed it by the data it can contribute (`feasibility_2026-10-21/`, report 12):
+
+| Class | What the study has |
+|---|---|
+| C | Only non-poolable incidence and/or crisis or symptom counts |
+| D | Only the perioperative steroid policy |
+
+These studies feed the descriptive parts of the review:
+- the policy map;
+- the crisis and symptomatic-AI tables;
+- the table of why incidence could not be pooled;
+- the predictor-domain map;
+- the study-characteristics table.
+
+They do not feed the pooled analyses. CF chose tiered extraction on 21 Oct 2026 and confirmed it on 5 Nov 2026: one AI pass, automatic checks, and a human spot check, instead of the full two-pass workflow.
+
+## What you extract
+
+| Sheet | Light pass |
+|---|---|
+| 1_Study | all variables |
+| 2_Cohort | all variables, including policy + policy_description, definition_level (when an AI definition is stated), the ten dom_* flags, pct_female, age, followup_months, eligibility_pending |
+| 3_Incidence | every row the paper reports, coded exactly as in task file v8: definition_level only when met, pool and pool_reason |
+| 7_Harms | every row: adrenal crisis, symptomatic AI, readmission for AI, replacement harm, other |
+| 8_RoB | one Hoy suggestion per cohort ("Hoy+review items"); assessor = "Claude (suggestion)" |
+| 4_Recovery, 5_Predictors, 6_DTA | **not filled** — see "Promote" below |
+| 9_Author_contact | not filled (no author queries for class C/D) |
+
+Give evidence (location + verbatim quote ≤ 120 characters) for every number and every key coded judgement (stratum, policy, definition_level, surgery_type, pool), exactly as in the full pre-fill.
+
+## Rules that matter most in a light pass (new in v2)
+
+Class C and D papers are mostly surgical series that mention adrenal insufficiency or steroids in a sentence or two. The rules below decide most of their coding. They are all in task file v8; this list only tells you where to look.
+- **Policy.** The boundary cases of R4 and R19, and R26 for papers that do not describe their perioperative practice:
+  - glucocorticoids mentioned only as treatment of patients with clinical AI → N, inferred, rev_policy_stated = no;
+  - a statement that no patient received glucocorticoids → N;
+  - "no patient needed replacement" alone → U;
+  - a rule by diagnosis is a stated policy, and the groups outside it are N, with "N, implied by the stated by-diagnosis rule (R19(d))" in policy_description (R47(e)); a protocol that the paper only cites does not set its code (R47(b)); the boundary between U, N and S is R47(g) (new in v4).
+- **Zero-event statements.** R8(xi), R15, R21, R22, R33, R34 and R35: when a whole-series statement may be split by stratum, which denominator to use, what timing to enter, and that a general "no serious complications" creates no crisis row.
+- **Level 3.** R27: the row needs a record that every patient counted was still on replacement after POD7.
+- **Strata.** R7 and R18 (benign non-adenoma lesions are NFA; a phaeochromocytoma with cortisol secretion is MACS), R30 (PA with cortisol co-secretion needs an abnormal DST), R31 (a CS cohort accepted on the diagnosis label alone says "diagnosis label only" in stratum_basis).
+- **Mixed series.** R17 for UNASSIGNABLE parents and their stratum subsets; cohort_id is a fixed key (R24(iii)).
+- **Study descriptors.** design (R3, with the clarification of 13 Nov 2026), centre (R12(i), R24(iv)), surgery type (R53(a), (b)), follow-up (R32, R49(e), R53(d)).
+- **Crisis and symptom rows (new in v3).** R37(iii), R40 and R46: each event once, under the paper's label; a post-phaeochromocytoma shock treated with pressors, fluids or transfusion and no glucocorticoid is "other", not a crisis; intravenous glucocorticoid without hypotension or shock, not called a crisis, is symptomatic AI only; a single narrated case gives no poolable symptomatic-AI row.
+- **Crisis labels (new in v4).** R52 and R54: a "crisis" whose described events contradict the label (fever, gastrointestinal upset) is other; one count of "crisis or shock" is an upper bound for crisis (pool = no); an undefined crisis in a phaeochromocytoma series keeps its label, stays pool = yes and gets a "CHECK:" tag; "steroid withdrawal syndrome" is symptomatic AI; an event recognised clinically and treated with glucocorticoid, with no diagnostic test, is symptomatic_AI with the definition starting "clinically suspected, not biochemically confirmed:" (R52(b), R54(b)); no crisis zero by elimination after an admission of unknown severity.
+- **Incidence timing and counts (new in v4).** R48: "timing not reported" for a level-2 row without a test day; the upper end of a window inside one timing group, and timing_days blank for a window across a boundary; no derived level-3 "minimum" rows; a subgroup of < 10 within a stratum gets no cohort.
+- **Strata (new in v4).** R51: bilateral series with > 20 % named hyperplasia are "PBMAH/PPNAD – describe only"; "diagnosis label only" for every label-only CS cohort; subsets by indication follow R17(i), by surgery type R45(e).
+- **Persistence and fixed-time counts (new in v3).** R39(c) and (d): under universal cover, "still on replacement at 2 months" is recovery data, not an incidence row; a zero status count at a fixed time is level 3 only if replacement between POD8 and that time is excluded.
+- **Explanations must match the coding**, as in the full pre-fill.
+
+## Promote instead of extracting
+
+R54(f) (new in v4) adds two points from light-pass batch 2 to the criteria below: write PROMOTE also when a rule may give the study a poolable row (Sun_NA, R19(a)); do not write it when promotion would add no poolable data (recovery only after operations outside the protocol; "all off replacement" with no time point; only a description of when tests were done; an abstract with a median but no number of patients).
+
+Write "PROMOTE: <what you found, with location>" in `issues` when the paper has any of the following:
+- a 3_Incidence row that meets its definition and would be pool = yes;
+- recovery data with a number of patients (median/mean time to recovery or to stopping replacement, a KM curve, % recovered at a time point);
+- a published effect estimate (OR/HR/RR/MD with CI) or DST category counts for AI or recovery;
+- an early-versus-later DTA comparison with an independent reference.
+
+The probe of 21 Oct was read before the batch rules R15–R37 existed. Under R15, R21(vi), R26 and R34 a zero-event statement in a series without testing can now give a poolable level-3 row (batch 3 gained four such rows). So code every incidence row by the rules, and promote whenever a row comes out pool = yes; this will happen more often than was expected on 5 Nov. Fill 3_Incidence as usual even when you promote. The study then goes through the full workflow v2 (independent AI check, CF, targeted human check), and your JSON serves as its pre-fill.
+
+## Flags (as in task file v8)
+- "EXCLUDE AT EXTRACTION? …" in `issues`, for any of these:
+  - no outcome and no postoperative steroid policy (R1b);
+  - every stratum < 10 patients (R14, R45(a));
+  - a treatment trial selected on established postoperative AI, with unilateral surgery not stated and no poolable row (R51(f));
+  - outside the review.
+- "OVERLAP: …", "SUPPLEMENT NEEDED: …", "REGISTRY ID: …", and "LANGUAGE: <language> full text" when the paper is not in the language of its list tag (as task file v8).
+- **"CHECK: <sheet>[<index>] <why>"** (new in v3), one issue per row, when you want a human to look at a row against the paper: a coding that depends on one sentence, a count by elimination you are unsure of, a label that may not fit the protocol definition (e.g. "CHECK: 7_Harms[0] the paper calls it a crisis but describes pressors and transfusion only"). <sheet> is the form sheet name and <index> the 0-based position of the row in that sheet's list. Every CHECK row goes into the human spot check. Use it for real doubts, not as a routine.
+
+## Output
+- **File:** one JSON per study, `<rayyan_id>.json`, in the format of task file v8 ("Output").
+- **Lists:** keep `recovery`, `predictors`, `dta` and `contact` as empty lists.
+- **Validator:** run the validator named in your prompt. It knows the light-pass scope (`--light`), so empty sheets are not errors. Fix every ERROR it reports.
