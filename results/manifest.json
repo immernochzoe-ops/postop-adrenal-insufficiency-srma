@@ -1,0 +1,1001 @@
+{
+  "date": "2026-11-25",
+  "revised": "2026-11-28",
+  "cover_note": "DRAFT of 25 Nov 2026 for the authors (CF, GD, NL), revised on 26 Nov 2026 after GD's checks of the digitised Kaplan–Meier curves and of the GRADE judgements, with the risk-of-bias ratings of GD and NL (disagreements resolved by CF), and on 28 Nov 2026 with GD's check of the other risk-of-bias ratings and CF's decisions on Ahn 2021 and on the flow diagram. Built by analysis/11_results_tables_figures.R and analysis/11b_results_docx.js from the saved analysis outputs; every number is read from the analysis files, none is typed. The trial registers, searched again without a date limit on 28 Nov 2026 and screened with the same workflow, are counted in the flow diagram.",
+  "built_by": "analysis/11_results_tables_figures.R",
+  "items": [
+    {
+      "type": "table",
+      "id": "Table1",
+      "part": "main",
+      "title": "Table 1. Characteristics of the included studies and cohorts, by stratum",
+      "footnotes": [
+        "438 studies with 783 cohorts. A study is counted under every stratum in which it has a cohort (MACS 66, CS 155, PA 79, PHEO 59, NFA 14, METS 7, UNASSIGNABLE 217), so the stratum columns add up to more than 438. MACS, mild autonomous cortisol secretion; CS, overt adrenal Cushing syndrome; PA, primary aldosteronism; PHEO, phaeochromocytoma; NFA, non-functioning or other benign lesion; METS, metastasis; Mixed, cohorts of mixed indication that cannot be assigned to one stratum.",
+        "Cohorts include indication or surgery subsets of larger cohorts (parent cohorts and their subsets are never pooled together). Patients: sum over the cohorts of a stratum that are not subsets of another cohort of the same stratum (All: cohorts that are not subsets of any cohort); patients reported in more than one overlapping report may be counted twice here (the analyses use the overlap rules R67–R69).",
+        "Policy: None, no perioperative glucocorticoid unless indicated by symptoms or tests; Selective, given on the result of a postoperative test; Universal with structured withdrawal testing, incidence measurable at the withdrawal test only; Universal without structured testing, duration only; Unclear, not reported.",
+        "Main analyses: cohorts contributing rows to the main analysis of each outcome (overlap rule R69 applied)."
+      ],
+      "csv": "tables/Table1.csv",
+      "landscape": true,
+      "font": 7.5,
+      "widths": [
+        3.2,
+        1.1,
+        1.1,
+        1.1,
+        1.1,
+        1.1,
+        1.1,
+        1.1,
+        1.1
+      ],
+      "section_rows": [
+        4,
+        9,
+        13,
+        18,
+        23,
+        30,
+        36,
+        41,
+        45
+      ],
+      "docx": true,
+      "nrow": 51,
+      "ncol": 9
+    },
+    {
+      "type": "table",
+      "id": "Table2",
+      "part": "main",
+      "title": "Table 2. Incidence of postoperative adrenal insufficiency, by stratum and definition level (main analysis)",
+      "footnotes": [
+        "Main analysis: one row per cohort and definition level (pool = yes, overlap rule R69, A8). Bayesian: hierarchical binomial model with cohorts within strata and partial pooling across strata (protocol §7.2); posterior median for a typical cohort with 95% credible interval (CrI) and 95% prediction interval (PI) for a new cohort. GLMM: frequentist binomial-normal random-effects model (sensitivity estimator), with I². Crude: pooled count with Clopper–Pearson interval.",
+        "Cells with fewer than 3 cohorts are tabulated, not pooled (§7.1); their strata still enter the Bayesian model. NFA level 3: no event in 3 cohorts, so the GLMM is not estimable and the Bayesian estimate rests on the prior and on partial pooling. The combined PA, PHEO and NFA estimate is exploratory (§7.2, v1.4).",
+        "Prophylaxis policy (meta-regression across strata, adjusted for stratum and level): selective vs none OR 52.6 (95% CI 8.9–311.5), universal with withdrawal testing vs none OR 142 (12.2–1,663); singular fit — see Table S5.",
+        "Sensitivity analyses (overlap sets S-OV1 and S-OV2, other thresholds, total adrenalectomy, policy, design, year, language, risk of bias): Tables S3 and S4. Any-definition (composite) sensitivity: Table S6."
+      ],
+      "csv": "tables/Table2.csv",
+      "landscape": true,
+      "font": 8,
+      "widths": [
+        1.3,
+        2.4,
+        0.8,
+        1.2,
+        1.6,
+        1.1,
+        1.5,
+        0.7,
+        1.5
+      ],
+      "section_rows": [],
+      "docx": true,
+      "nrow": 16,
+      "ncol": 9
+    },
+    {
+      "type": "table",
+      "id": "Table3",
+      "part": "main",
+      "title": "Table 3. Recovery of the hypothalamic–pituitary–adrenal axis after unilateral adrenalectomy",
+      "footnotes": [
+        "Royston–Parmar (main analysis for the time course, §7.3 and A13): one-stage flexible parametric model (3 degrees of freedom) with a gamma-frailty random effect for cohort, fitted to individual times reconstructed from the published Kaplan–Meier curves (Guyot method); 'typical cohort' = frailty 1, 'averaged over cohorts' = marginal over the frailty distribution. Not recovered = still on glucocorticoid replacement (or not yet passing the recovery test). Patients at 24 months: the cohorts followed that long.",
+        "Pooled published medians (A12): random-effects pooling of the log median (variance from the IQR); MACS: 95% PI 1.8–14.4 months, I² 75%, range of cohort medians 3.3–12.0 months; CS: 95% PI 3.1–54.9 months, I² 96%, range of cohort medians 6.0–28.0 months.",
+        "PA: one cohort with a curve (17 patients) and one cohort with a published median (4 patients); not pooled (§7.1).",
+        "Pooled percentages of recovered patients as reported by the cohorts (supplementary under A13): Table S7. Sensitivity of the model (degrees of freedom, frailty distribution, overlap set S-OV2, without the claims-data cohort Ahn 2021): Table S9."
+      ],
+      "csv": "tables/Table3.csv",
+      "landscape": true,
+      "font": 8,
+      "widths": [
+        0.9,
+        2.6,
+        0.8,
+        1.2,
+        1.4,
+        1.35,
+        1.35,
+        1.35,
+        1.35
+      ],
+      "section_rows": [],
+      "docx": true,
+      "nrow": 8,
+      "ncol": 9
+    },
+    {
+      "type": "table",
+      "id": "Table4",
+      "part": "main",
+      "title": "Table 4. Preoperative predictors of postoperative adrenal insufficiency and of delayed recovery (pooled where at least two cohorts)",
+      "footnotes": [
+        "Pairwise pooling (random effects, REML; DerSimonian–Laird if REML did not converge) of study estimates on a common scale (A6, A7): one estimate per cohort and exposure (A8), pooled when at least two cohorts report it (A9). Direction: postoperative AI, ratio > 1 = higher odds of AI; delayed recovery, ratio > 1 = slower recovery or persisting AI (hazard ratios for recovery inverted where needed). Sex: male vs female (female = reference).",
+        "15 further exposure–outcome groups have a single estimate and are tabulated in Table S13 with the overlap sensitivity analyses (S-OV1, S-OV2).",
+        "Dose–response: one-stage binomial model of category-level counts (8 studies, 18 DST categories; natural spline with knots at 25, 94.2, 165.6 nmol/L; random intercept for study); open bottom category midpoint = upper bound / 2 (A10). P(AI) is already above 25% at the lowest category, so no DST value corresponds to 25%. Category rows: Table S14; curve: Figure 3.",
+        "Recovery moderators pre-specified in §7.3 (sex, extent of surgery), within-study and ecological analyses shown separately: Table S12."
+      ],
+      "csv": "tables/Table4.csv",
+      "landscape": true,
+      "font": 8,
+      "widths": [
+        1.2,
+        1.9,
+        2.3,
+        0.7,
+        0.7,
+        1.2,
+        1.4,
+        0.6,
+        2.1
+      ],
+      "section_rows": [],
+      "docx": true,
+      "nrow": 19,
+      "ncol": 9
+    },
+    {
+      "type": "table",
+      "id": "Table5",
+      "part": "main",
+      "title": "Table 5. Adrenal crisis, symptomatic adrenal insufficiency and readmission for adrenal insufficiency after unilateral adrenalectomy",
+      "footnotes": [
+        "Main analysis (pool = yes; overlap rule R69). Bayesian: hierarchical binomial model by stratum (cohorts within strata, partial pooling), posterior median for a typical cohort with 95% CrI; zero-event cohorts are kept (no continuity correction). Crude: pooled count with Clopper–Pearson interval. Cells with fewer than 3 cohorts are tabulated (§7.1).",
+        "Symptomatic AI: the Bayesian estimate for a typical cohort is lower than the crude proportion where a few large cohorts with many events dominate the count (for example MACS); both are shown.",
+        "Sensitivity analyses (S-OV1, S-OV2, without rows recording clinically suspected AI that was not biochemically confirmed): Table S16; cohorts of other or mixed indication, tabulated: Table S17."
+      ],
+      "csv": "tables/Table5.csv",
+      "landscape": false,
+      "font": 8,
+      "widths": [
+        1.4,
+        0.8,
+        0.7,
+        0.9,
+        1.1,
+        1.6,
+        1.6
+      ],
+      "section_rows": [],
+      "docx": true,
+      "nrow": 15,
+      "ncol": 7
+    },
+    {
+      "type": "table",
+      "id": "Table6",
+      "part": "main",
+      "title": "Table 6. Certainty of the evidence (GRADE; draft summary of findings)",
+      "footnotes": [
+        "DRAFT judgements by the pre-specified rules A11 (accepted by CF on 25 Nov 2026): start at high certainty; thresholds — incidence and not recovered 10% and 50%, adrenal crisis 1% and 5%, median recovery 3 and 12 months; risk of bias −1 if at least half the patients come from high-risk cohorts (Hoy overall); inconsistency −1 if two cohorts have point estimates in different zones and non-overlapping 95% CIs, −2 if such a pair is two zones apart (an estimate exactly on a threshold belongs to the zone above it); imprecision −1 for each threshold that lies strictly inside the pooled interval (a limit equal to a threshold does not count); indirectness −1 for level-3 definitions (replacement beyond POD 7) only; publication bias judged only where at least 10 cohorts and the tests are interpretable (Egger and Peters p < 0.10). Checked by GD on 26 Nov 2026. Risk of bias: the Hoy overall ratings of GD and NL (independent, AI-assisted with human review), disagreements arbitrated by CF (Table S18).",
+        "Royston–Parmar rows: the model describes the cohorts with a published Kaplan–Meier curve (MACS 5 cohorts, 501 patients; CS 6 cohorts, 1,364 patients), not every cohort of the stratum; cohorts and patients are those of the model, and inconsistency is judged on the cohorts with a Kaplan–Meier estimate at each time (Table S21).",
+        "The 'high' ratings follow mechanically from the rules (few cohorts, a model built on reconstructed data) and are not to be read as strong evidence: MACS not recovered (Royston–Parmar), 3 months; MACS median recovery time (Royston–Parmar). For comparison: MACS not recovered at 3 months: 65.4% (95% CI 54.4%–74.4%) by the model (5 cohorts with a published curve) and 10.3% (95% CrI 0.7%–61.3%) from the pooled reported percentages of 9 cohorts (1 of their studies also in the model); MACS median recovery time, months: 5.1 (95% CI 3.5–7.8) by the model (5 cohorts with a published curve) and 5.1 (95% CI 3.2–8.3) from the pooled published medians of 5 cohorts (1 of their studies also in the model).",
+        "The certainty depends on the estimator for PA incidence, level 2; NFA incidence, level 3; Table S21 gives the rating with each estimator.",
+        "Close to the rules' limits (GD's check): MACS median recovery time (pooled published medians); the margins are in Table S21.",
+        "Supplementary outcome (pooled reported percentages) and the notes behind every judgement: Table S21."
+      ],
+      "csv": "tables/Table6.csv",
+      "landscape": true,
+      "font": 7.5,
+      "widths": [
+        2.3,
+        0.7,
+        0.8,
+        1,
+        1.7,
+        0.9,
+        1,
+        0.9,
+        0.9,
+        1,
+        0.8
+      ],
+      "section_rows": [],
+      "docx": true,
+      "nrow": 24,
+      "ncol": 11
+    },
+    {
+      "type": "figure",
+      "id": "Figure1",
+      "part": "main",
+      "title": "Figure 1. Study selection (PRISMA 2020 flow diagram; DRAFT counts for the authors to verify)",
+      "legend": [
+        "Counts computed from the final decision files of every screening step (analysis/11a_prisma_counts.py) and from Study_index of the data lock; every count and its source: Table S1; studies excluded after full-text inclusion: Table S2. AI first pass: a large language model (Claude, Anthropic) screened every record against the written criteria (protocol §5.3); no record was included by the AI alone.",
+        "Exclusion reasons at full text: E1 not adrenalectomy; E2 bilateral only or unilateral results not separable; E3 carcinoma, ACTH-dependent or other excluded cause only; E4 no adrenal-insufficiency, HPA, replacement, test or crisis outcome; E5 no defined denominator; E6 children or pregnancy only; E8 other report of an included study (linked and counted once); E9 conference abstract without numbers.",
+        "Trial registers: the browser searches of ClinicalTrials.gov and ICTRP on 7 Sep 2026 were not imported and their screening is not documented, and the update search covered registrations from 7 Sep 2026 only, so both registers were searched again without a date limit on 28 Nov 2026 and the 95 trials not screened before were screened with the same workflow (searches/registers_2026-11-28/). Registrations that came with the database searches (ClinicalTrials.gov records in Embase, registry records in CENTRAL) are counted with them: the 12 ClinicalTrials.gov registrations of the 7–8 Sep set that reached full text were assessed on the registration (28 Nov 2026), and 10 registrations screened both in the 7–8 Sep set and in the update are counted once, in the 7–8 Sep search. A registration of an eligible study without results is listed as ongoing, or as awaiting classification when the study was completed without results or a report."
+      ],
+      "png": "figures/Figure1_PRISMA_flow.png",
+      "pdf": "figures/Figure1_PRISMA_flow.pdf",
+      "width_in": 7.5,
+      "height_in": 7.28
+    },
+    {
+      "type": "figure",
+      "id": "Figure2",
+      "part": "main",
+      "title": "Figure 2. Incidence of postoperative adrenal insufficiency by definition level and stratum: cohorts and pooled estimates (main analysis)",
+      "legend": [
+        "Each square is one cohort (size proportional to the number of patients; label = study, AI events / patients) with its exact 95% CI; the numbers on the right are the percentage and 95% CI. Pooled (diamond): Bayesian hierarchical model, posterior median for a typical cohort with 95% CrI (solid) and 95% prediction interval for a new cohort (dashed), shown for cells with at least 3 cohorts (§7.1). 53 cohort-level rows from 32 studies.",
+        "Level 1: stimulation test; level 2: morning cortisol below a threshold; level 3: replacement continued beyond postoperative day 7. Abbreviations as in Table 1."
+      ],
+      "png": "figures/Figure2_forest_incidence.png",
+      "pdf": "figures/Figure2_forest_incidence.pdf",
+      "width_in": 7,
+      "height_in": 8.53
+    },
+    {
+      "type": "figure",
+      "id": "Figure3",
+      "part": "main",
+      "title": "Figure 3. Preoperative DST cortisol and the probability of postoperative adrenal insufficiency (one-stage dose–response)",
+      "legend": [
+        "Curve: one-stage binomial mixed model of the category-level counts (8 studies, 18 categories; random intercept for study) with a natural cubic spline (knots at 25, 94.2, 165.6 nmol/L) and its 95% CI (shaded); dashed: linear model (OR 1.60 per 1 µg/dL, 95% CI 1.40–1.84). Circles: observed proportion in each DST category, plotted at the category midpoint (open bottom category: upper bound / 2, A10), area proportional to the number of patients. Non-linearity: Wald p = 0.37; likelihood-ratio p = 0.26.",
+        "Shaded band: DST cortisol 50–138 nmol/L (1.8–5 µg/dL), the range that defines MACS. The pre-specified second panel (DST cortisol and median recovery time) is not estimable: no study reported recovery by DST category with times."
+      ],
+      "png": "figures/Figure3_dose_response_DST.png",
+      "pdf": "figures/Figure3_dose_response_DST.pdf",
+      "width_in": 6,
+      "height_in": 4
+    },
+    {
+      "type": "figure",
+      "id": "Figure4",
+      "part": "main",
+      "title": "Figure 4. Recovery of the hypothalamic–pituitary–adrenal axis after unilateral adrenalectomy, by stratum",
+      "legend": [
+        "Grey steps: Kaplan–Meier curve of each cohort, reconstructed from the published curve (14 curves from 12 cohorts; Table S10 and S11). Blue: one-stage Royston–Parmar model with gamma frailty for cohort (3 degrees of freedom) — solid line and band, typical cohort with 95% CI; dashed, averaged over cohorts. Primary aldosteronism: one cohort, not pooled (§7.1).",
+        "Recovery = end of glucocorticoid replacement or a passed recovery test, as defined by each study (claims data in Ahn 2021: end of prescriptions). Pooled values at 3, 6, 12 and 24 months: Table 3."
+      ],
+      "png": "figures/Figure4_recovery_RP.png",
+      "pdf": "figures/Figure4_recovery_RP.pdf",
+      "width_in": 7.2,
+      "height_in": 3
+    },
+    {
+      "type": "figure",
+      "id": "Figure5",
+      "part": "main",
+      "title": "Figure 5. Preoperative predictors of postoperative adrenal insufficiency and of delayed recovery: pooled estimates (main analysis)",
+      "legend": [
+        "Random-effects pooled ratio with 95% CI for every exposure–outcome group with at least two cohorts (k), with I²; values in Table 4. Study estimates behind each pooled value: Figure S4; single-study estimates and overlap sensitivity analyses: Table S13.",
+        "DST, 1-mg dexamethasone suppression test cortisol; OR, odds ratio; HR, hazard ratio."
+      ],
+      "png": "figures/Figure5_predictors_pooled.png",
+      "pdf": "figures/Figure5_predictors_pooled.pdf",
+      "width_in": 7,
+      "height_in": 4.1
+    },
+    {
+      "type": "table",
+      "id": "TableS1",
+      "part": "supplement",
+      "title": "Table S1. Counts in the PRISMA flow diagram (Figure 1)",
+      "footnotes": [
+        "Every count is computed by analysis/11a_prisma_counts.py from the final decision file of each screening step, with the documented totals asserted; the export files of the 7–8 Sep 2026 search were lost on 11 Sep 2026, so its source counts come from 03_Search_log_v1.md. The full audit trail (188 rows: every step, box, derivation and source file) is in results/prisma/PRISMA_counts_screening_2026-11-25.csv and in the workbook (sheet TableS1_full).",
+        "Streams: databases and registers = 7–8 Sep 2026 search (6 databases), update search of 20 Nov 2026 (7 databases, CENTRAL and 2 trial registers) and the 2 trial registers searched again without a date limit on 28 Nov 2026 (ClinicalTrials.gov, ICTRP); other methods = citation searching (Scopus and OpenCitations, forward and backward, of the Includes; 4 snowball candidates), Google Scholar (first 200 records) and 2 studies cited by update-search records."
+      ],
+      "csv": "tables/TableS1.csv",
+      "landscape": false,
+      "font": 8,
+      "widths": [
+        5.2,
+        1.2
+      ],
+      "section_rows": [],
+      "docx": true,
+      "nrow": 32,
+      "ncol": 2
+    },
+    {
+      "type": "table",
+      "id": "TableS2",
+      "part": "supplement",
+      "title": "Table S2. Studies included at full text and excluded at data extraction or data lock",
+      "footnotes": [
+        "Reason groups assigned by Claude from the decision notes in Study_index (CF's decisions of 21 Oct – 24 Nov 2026) and checked by CF (28 Nov 2026). Class E: the data-yield probe found nothing extractable for the review (excluded by CF on 5, 22 and 24 Nov 2026). Notes: results/prisma/PRISMA_extraction_exclusions_2026-11-25.csv."
+      ],
+      "csv": "tables/TableS2.csv",
+      "landscape": false,
+      "font": 8,
+      "widths": [
+        3.2,
+        1.4,
+        1.6,
+        1
+      ],
+      "section_rows": [],
+      "docx": true,
+      "nrow": 46,
+      "ncol": 4
+    },
+    {
+      "type": "table",
+      "id": "TableS3",
+      "part": "supplement",
+      "title": "Table S3. Incidence of postoperative AI: sensitivity analyses, Bayesian model (cells pooled in the main analysis)",
+      "footnotes": [
+        "Posterior median % for a typical cohort (95% CrI); k, cohorts. 'k n' alone: fewer than 3 cohorts left, not pooled; —: no cohort left. Column = stratum and definition level (L1 stimulation test, L2 morning cortisol, L3 replacement beyond POD 7).",
+        "S-OV1: in every overlap set the alternative report replaces the main one; S-OV2: possible partial overlaps left out (rule R67); A1: the other threshold of the two cohorts with two level-2 rows."
+      ],
+      "csv": "tables/TableS3.csv",
+      "landscape": true,
+      "font": 7.5,
+      "widths": [
+        3,
+        1.35,
+        1.35,
+        1.35,
+        1.35,
+        1.35,
+        1.35,
+        1.35
+      ],
+      "section_rows": [],
+      "docx": true,
+      "nrow": 10,
+      "ncol": 8
+    },
+    {
+      "type": "table",
+      "id": "TableS4",
+      "part": "supplement",
+      "title": "Table S4. Incidence of postoperative AI: sensitivity analyses, frequentist GLMM (cells pooled in the main analysis)",
+      "footnotes": [
+        "Binomial-normal random-effects model (ML); pooled % (95% CI); k, cohorts. 'k n' alone: fewer than 3 cohorts or not estimable (no event)."
+      ],
+      "csv": "tables/TableS4.csv",
+      "landscape": true,
+      "font": 7.5,
+      "widths": [
+        3,
+        1.35,
+        1.35,
+        1.35,
+        1.35,
+        1.35,
+        1.35,
+        1.35
+      ],
+      "section_rows": [],
+      "docx": true,
+      "nrow": 10,
+      "ncol": 8
+    },
+    {
+      "type": "table",
+      "id": "TableS5",
+      "part": "supplement",
+      "title": "Table S5. Incidence of postoperative AI: meta-regression across strata",
+      "footnotes": [
+        "Binomial mixed model of the main-analysis rows with random intercepts for study and cohort; each model adds one moderator to stratum and definition level (reference: MACS, level 1; policy: none; surgery: unclear). Pre-specified moderators (§7.2) with at least 10 cohorts. Singular fits (between-study variance at the boundary) are marked; METS (no events) and cortical-sparing surgery are not estimable. % female is ecological and hypothesis-generating."
+      ],
+      "csv": "tables/TableS5.csv",
+      "landscape": false,
+      "font": 7.5,
+      "widths": [
+        2.4,
+        1.9,
+        1.4,
+        0.6,
+        0.9,
+        0.9
+      ],
+      "section_rows": [],
+      "docx": true,
+      "nrow": 64,
+      "ncol": 6
+    },
+    {
+      "type": "table",
+      "id": "TableS6",
+      "part": "supplement",
+      "title": "Table S6. Incidence of postoperative AI under any definition (composite sensitivity analysis)",
+      "footnotes": [
+        "All cohorts with an incidence row under any definition (levels 1–3 and the authors' composite definitions), one row per cohort by the definition hierarchy, pooled by stratum without separating levels (sensitivity analysis; D22 applied). Rows added by this analysis: results/tables (workbook sheet TableS6_rows)."
+      ],
+      "csv": "tables/TableS6.csv",
+      "landscape": false,
+      "font": 8,
+      "widths": [
+        2.2,
+        0.7,
+        0.7,
+        1,
+        1.4,
+        1.4,
+        1.4
+      ],
+      "section_rows": [],
+      "docx": true,
+      "nrow": 12,
+      "ncol": 7
+    },
+    {
+      "type": "table",
+      "id": "TableS7",
+      "part": "supplement",
+      "title": "Table S7. Recovery: pooled percentages of recovered patients as reported by the cohorts (supplementary analysis, A13)",
+      "footnotes": [
+        "Cohorts that report the percentage recovered at 3, 6, 12 or 24 months (D22: a parent and its subsets never together). Bayesian binomial-normal model per stratum and time (typical cohort); GLMM and crude pooled counts as sensitivity. These percentages come from different, smaller sets of cohorts at each time and are not a recovery curve; the time course is estimated by the Royston–Parmar model (Table 3), so these are supplementary (A13)."
+      ],
+      "csv": "tables/TableS7.csv",
+      "landscape": true,
+      "font": 7.5,
+      "widths": [
+        2.4,
+        0.7,
+        0.6,
+        0.7,
+        1.1,
+        1.5,
+        1,
+        1.5,
+        0.6,
+        1.4
+      ],
+      "section_rows": [],
+      "docx": true,
+      "nrow": 36,
+      "ncol": 10
+    },
+    {
+      "type": "table",
+      "id": "TableS8",
+      "part": "supplement",
+      "title": "Table S8. Recovery: pooled median time to recovery, main and sensitivity analyses",
+      "footnotes": [
+        "Random-effects pooling of the log median time (variance from the IQR; means with SD converted under a log-normal assumption in the 'adding means' analysis). Main analysis: published medians with IQR (A12)."
+      ],
+      "csv": "tables/TableS8.csv",
+      "landscape": true,
+      "font": 7.5,
+      "widths": [
+        2.6,
+        0.7,
+        0.7,
+        0.9,
+        1.4,
+        1,
+        0.6,
+        1.2,
+        2
+      ],
+      "section_rows": [],
+      "docx": true,
+      "nrow": 14,
+      "ncol": 9
+    },
+    {
+      "type": "table",
+      "id": "TableS9",
+      "part": "supplement",
+      "title": "Table S9. Recovery: Royston–Parmar model, main specification and sensitivity analyses (% not recovered)",
+      "footnotes": [
+        "Main specification: 3 degrees of freedom, gamma frailty, typical cohort. The log-normal frailty did not converge for CS. Excluding Ahn 2021: a claims-data cohort (end of prescriptions, no biochemical test) with 71% of the CS patients."
+      ],
+      "csv": "tables/TableS9.csv",
+      "landscape": true,
+      "font": 7,
+      "widths": [
+        1.8,
+        0.6,
+        1.1,
+        1.6,
+        0.9,
+        1.2,
+        1.1,
+        1.1,
+        1.1,
+        1.1,
+        1.2
+      ],
+      "section_rows": [],
+      "docx": true,
+      "nrow": 22,
+      "ncol": 11
+    },
+    {
+      "type": "table",
+      "id": "TableS10",
+      "part": "supplement",
+      "title": "Table S10. Published Kaplan–Meier curves of recovery: used and not used",
+      "footnotes": [
+        "Curves digitised by column tracking of the curve colour with axis calibration on the tick labels (analysis/km/digitise_km_1125.py); individual times reconstructed with the Guyot method (IPDfromKM) or, for curves with few steps, exactly from the step heights, the number of patients and the censoring marks. Checked by GD on 26 Nov 2026 (protocol §6; overlay images in analysis/km/checks/): the traced curves and the exact reconstructions agree with the published figures; two censoring times of Heinrich 2019 were corrected to the values in the paper's text."
+      ],
+      "csv": "tables/TableS10.csv",
+      "landscape": true,
+      "font": 7.5,
+      "widths": [
+        2.4,
+        1,
+        0.8,
+        0.7,
+        5.6
+      ],
+      "section_rows": [],
+      "docx": true,
+      "nrow": 26,
+      "ncol": 5
+    },
+    {
+      "type": "table",
+      "id": "TableS11",
+      "part": "supplement",
+      "title": "Table S11. Reconstruction check of the digitised Kaplan–Meier curves",
+      "footnotes": [
+        "Maximum absolute difference between the Kaplan–Meier curve of the reconstructed individual times and the digitised curve (proportion scale). Published median where the paper reports one.",
+        "Ahn 2021 (CS): the median printed on the published figure does not match the point where the published curve itself crosses 50% (GD's check, 26 Nov 2026); the reconstruction follows the curve, and the pooled published medians (Table 3, A12) use the printed median. With the curve's median for Ahn 2021 (11.1 months) instead, the pooled CS median of the published medians would be 13.4 months (95% CI 7.0–25.6) rather than 13.1 (6.8–25.3); certainty by the A11 rules: very low either way (sensitivity analysis, CF 28 Nov 2026). Lee 2026 (MACS) shows a smaller inconsistency of the same kind; it reports no interquartile range and is not among the pooled published medians."
+      ],
+      "csv": "tables/TableS11.csv",
+      "landscape": true,
+      "font": 7.5,
+      "widths": [
+        2.6,
+        0.7,
+        1.1,
+        1.1,
+        1.3,
+        1.8,
+        2
+      ],
+      "section_rows": [],
+      "docx": true,
+      "nrow": 14,
+      "ncol": 7
+    },
+    {
+      "type": "table",
+      "id": "TableS12",
+      "part": "supplement",
+      "title": "Table S12. Pre-specified moderators of recovery (§7.3): sex and extent of surgery, within-study and ecological analyses",
+      "footnotes": [
+        "§7.3 (v1.2) pre-specified sex as a moderator of recovery time, with faster recovery expected in women (faster renewal of the adrenal cortex in female mice); the two analyses are shown separately. Within-study: estimates reported inside studies, male vs female (female = reference; ratio > 1 = slower recovery or more AI in men) and cortical-sparing vs total. Ecological: meta-regression of cohort median recovery times (log scale) on the cohort's share of women or on surgery type, adjusted for stratum; ratio > 1 = longer median recovery — subject to ecological bias and hypothesis-generating. Both analyses point away from the pre-specified direction (women not faster), without strong evidence."
+      ],
+      "csv": "tables/TableS12.csv",
+      "landscape": true,
+      "font": 7.5,
+      "widths": [
+        2.6,
+        1.6,
+        1.3,
+        2.6,
+        0.8,
+        1.3,
+        0.6
+      ],
+      "section_rows": [],
+      "docx": true,
+      "nrow": 10,
+      "ncol": 7
+    },
+    {
+      "type": "table",
+      "id": "TableS13",
+      "part": "supplement",
+      "title": "Table S13. Predictors: all exposure–outcome groups (pooled and single estimates) with the overlap sensitivity analyses",
+      "footnotes": [
+        "Single estimates (k = 1) are tabulated, not pooled (A9). —: the group has no estimate in that analysis. Harmonised study rows: workbook sheet TableS13_rows."
+      ],
+      "csv": "tables/TableS13.csv",
+      "landscape": true,
+      "font": 6.5,
+      "widths": [
+        1.1,
+        1.5,
+        2.2,
+        0.6,
+        0.6,
+        0.7,
+        1.5,
+        1.6,
+        1.6
+      ],
+      "section_rows": [],
+      "docx": true,
+      "nrow": 31,
+      "ncol": 9
+    },
+    {
+      "type": "table",
+      "id": "TableS14",
+      "part": "supplement",
+      "title": "Table S14. DST cortisol categories in the dose–response analysis",
+      "footnotes": [
+        "22 category rows from 8 studies (the model uses 18 categories; rows of the same patients are not entered twice). Dose: group median where reported, otherwise the midpoint; open bottom category = upper bound / 2 (A10); open top category: see the extraction notes."
+      ],
+      "csv": "tables/TableS14.csv",
+      "landscape": false,
+      "font": 8,
+      "widths": [
+        1.4,
+        2.4,
+        1.3,
+        1,
+        0.9,
+        0.7
+      ],
+      "section_rows": [],
+      "docx": true,
+      "nrow": 22,
+      "ncol": 6
+    },
+    {
+      "type": "table",
+      "id": "TableS15",
+      "part": "supplement",
+      "title": "Table S15. Diagnostic accuracy of early postoperative cortisol tests: study rows (tabulated)",
+      "footnotes": [
+        "Pre-specified bivariate and multiple-thresholds models (§7.5–7.7) need at least 4 studies with a reference standard independent of the index test; fewer qualified, so diagnostic accuracy is descriptive (§7.6, v1.4) and the pre-specified SROC figure and threshold table are not estimable."
+      ],
+      "csv": "tables/TableS15.csv",
+      "landscape": true,
+      "font": 6,
+      "widths": [
+        1.2,
+        0.6,
+        1.3,
+        0.4,
+        0.7,
+        2,
+        0.5,
+        0.7,
+        0.4,
+        0.9,
+        0.6,
+        0.6,
+        0.5,
+        2
+      ],
+      "section_rows": [],
+      "docx": true,
+      "nrow": 23,
+      "ncol": 14
+    },
+    {
+      "type": "table",
+      "id": "TableS16",
+      "part": "supplement",
+      "title": "Table S16. Harms: main and sensitivity analyses",
+      "footnotes": [],
+      "csv": "tables/TableS16.csv",
+      "landscape": true,
+      "font": 7.5,
+      "widths": [
+        2.8,
+        1.3,
+        0.7,
+        0.7,
+        0.8,
+        1.1,
+        1.5,
+        1.4
+      ],
+      "section_rows": [],
+      "docx": true,
+      "nrow": 57,
+      "ncol": 8
+    },
+    {
+      "type": "table",
+      "id": "TableS17",
+      "part": "supplement",
+      "title": "Table S17. Harms in cohorts of mixed or other indication (tabulated, not pooled)",
+      "footnotes": [],
+      "csv": "tables/TableS17.csv",
+      "landscape": true,
+      "font": 6.5,
+      "widths": [
+        1,
+        1.2,
+        2.2,
+        0.8,
+        0.8,
+        0.6,
+        4.4
+      ],
+      "section_rows": [],
+      "docx": true,
+      "nrow": 85,
+      "ncol": 7
+    },
+    {
+      "type": "table",
+      "id": "TableS18",
+      "part": "supplement",
+      "title": "Table S18. Risk of bias (Hoy tool with review-specific items) of the cohorts in the main analyses",
+      "footnotes": [
+        "n (%) of cohorts by rating. Rated by GD and NL independently, with AI assistance and human review (protocol §6 asks for independent human assessment: a deviation); overall ratings on which they differed were arbitrated by CF; for item-level disagreements, the more severe of the two ratings was taken. Cohorts so rated: incidence 41 of 45; recovery 47 of 54; harms 115 of 117. The other cohorts (incidence 4, recovery 7, harms 2), which appear only in descriptive tables, carry Claude's drafts checked by GD (one person, as protocol §6 (v1.4) requires; AI-assisted with human review). Ratings of each cohort: Tables S23–S25."
+      ],
+      "csv": "tables/TableS18.csv",
+      "landscape": false,
+      "font": 8,
+      "widths": [
+        1.1,
+        3,
+        0.9,
+        0.9,
+        0.9,
+        0.9
+      ],
+      "section_rows": [],
+      "docx": true,
+      "nrow": 30,
+      "ncol": 6
+    },
+    {
+      "type": "table",
+      "id": "TableS19",
+      "part": "supplement",
+      "title": "Table S19. Small-study effects (outcomes with at least 10 cohorts)",
+      "footnotes": [
+        "Funnel plots: Figure S3."
+      ],
+      "csv": "tables/TableS19.csv",
+      "landscape": true,
+      "font": 7.5,
+      "widths": [
+        3.2,
+        0.7,
+        0.9,
+        0.7,
+        0.7,
+        0.7,
+        0.8,
+        3
+      ],
+      "section_rows": [],
+      "docx": true,
+      "nrow": 13,
+      "ncol": 8
+    },
+    {
+      "type": "table",
+      "id": "TableS20",
+      "part": "supplement",
+      "title": "Table S20. Sensitivity analyses that changed an estimate beyond the pre-set margin",
+      "footnotes": [
+        "All sensitivity analyses of every outcome (420 rows) and the main vs S-OV1 vs S-OV2 comparison: workbook sheets TableS20_all and TableS20_overlap."
+      ],
+      "csv": "tables/TableS20.csv",
+      "landscape": true,
+      "font": 6.5,
+      "widths": [
+        0.8,
+        1.6,
+        0.8,
+        0.8,
+        2.4,
+        0.7,
+        1.2,
+        0.6,
+        1,
+        0.9
+      ],
+      "section_rows": [],
+      "docx": true,
+      "nrow": 39,
+      "ncol": 10
+    },
+    {
+      "type": "table",
+      "id": "TableS21",
+      "part": "supplement",
+      "title": "Table S21. GRADE: every judgement with its basis (draft)",
+      "footnotes": [
+        "Rules A11 as in Table 6; checked by GD on 26 Nov 2026. Notes on single rows:",
+        "PA incidence, level 2 — certainty depends on the estimator: low with the main Bayesian model, 42.5% (10.1%–77.2%); very low with separate-strata Bayesian models (A4), 32.5% (7.3%–75.6%); moderate with the GLMM (§7.2), 25.1% (11.9%–45.5%).",
+        "NFA incidence, level 3 — certainty depends on the estimator: very low with the main Bayesian model, 0.6% (0.0%–11.0%); very low with separate-strata Bayesian models (A4), 6.7% (0.7%–44.1%); low with the exact pooled count (0/92; no event in any cohort, §7.2), 0.0% (0.0%–3.9%).",
+        "MACS not recovered (Royston–Parmar), 24 months — inconsistency judged on the 4 of 5 cohorts with a Kaplan–Meier estimate at 24 months (not Kim_2016_MACS: follow-up ends at 14.0 months).",
+        "CS not recovered (Royston–Parmar), 3 months — inconsistency judged on the 5 of 6 cohorts with a Kaplan–Meier estimate at 3 months (not Berr_2015_CS_UA: Kaplan–Meier estimate 100%, no confidence interval).",
+        "CS not recovered (Royston–Parmar), 6 months — inconsistency judged on the 5 of 6 cohorts with a Kaplan–Meier estimate at 6 months (not Berr_2015_CS_UA: Kaplan–Meier estimate 100%, no confidence interval).",
+        "CS not recovered (Royston–Parmar), 12 months — inconsistency judged on the 5 of 6 cohorts with a Kaplan–Meier estimate at 12 months (not Berr_2015_CS_UA: Kaplan–Meier estimate 100%, no confidence interval).",
+        "MACS median recovery time (pooled published medians) — close to the rules' limits (GD's check, 26 Nov 2026): 49.1% of patients (104 of 212) from high-RoB cohorts, against the 50% rule; pooled interval limit 3.15 months against the 3-month threshold; 2 non-overlapping pairs of cohorts in different zones, both with DeLaVilleon_2016_MACS, the widest-separated Akkus_2026_MACS 3.65 (2.35–5.67) and DeLaVilleon_2016_MACS 12.00 (7.60–18.96), 1.92 months apart.",
+        "MACS not recovered (pooled reported percentages), 24 months — close to the rules' limits (GD's check, 26 Nov 2026): 52.1% of patients (101 of 194) from high-RoB cohorts, against the 50% rule; pooled interval limit 9.58% against the 10% threshold; 5 non-overlapping pairs of cohorts in different zones, all with DeLaVilleon_2016_MACS, the widest-separated Perysinakis_2013_MACS 0.00% (0.00%–11.94%) and DeLaVilleon_2016_MACS 38.46% (23.36%–55.38%), 11.42 percentage points apart."
+      ],
+      "csv": "tables/TableS21.csv",
+      "landscape": true,
+      "font": 6.5,
+      "widths": [
+        1.7,
+        0.6,
+        0.6,
+        1.4,
+        1.5,
+        1.7,
+        1.4,
+        0.7,
+        1.2,
+        0.7
+      ],
+      "section_rows": [],
+      "docx": true,
+      "nrow": 32,
+      "ncol": 10
+    },
+    {
+      "type": "table",
+      "id": "TableS22",
+      "part": "supplement",
+      "title": "Table S22. Predictor domains analysed with a reported effect, by stratum (cohorts)",
+      "footnotes": [
+        "Cohorts in which the domain was analysed and an effect was reported / all cohorts of the stratum; the other categories (analysed without a usable effect, not analysed, unclear) are in the workbook sheet TableS22_long and in Figure S1."
+      ],
+      "csv": "tables/TableS22.csv",
+      "landscape": false,
+      "font": 8,
+      "widths": [
+        2,
+        0.75,
+        0.75,
+        0.75,
+        0.75,
+        0.75,
+        0.75,
+        0.75
+      ],
+      "section_rows": [],
+      "docx": true,
+      "nrow": 10,
+      "ncol": 8
+    },
+    {
+      "type": "table",
+      "id": "TableS23",
+      "part": "supplement",
+      "title": "Table S23. Risk of bias of each cohort in a pooled analysis: Hoy tool with the review-specific items",
+      "footnotes": [
+        "The 172 cohorts (128 studies) in at least one pooled analysis of incidence, recovery or harms. Hoy items: H1 target population represented; H2 sampling frame; H3 random or census selection; H4 non-response bias; H5 data collected directly; H6 acceptable case definition; H7 valid and reliable instrument; H8 same mode of data collection; H9 appropriate numerator and denominator. Review-specific items: R1 glucocorticoid policy stated; R2 definition of AI and cortisol assay stated; R3 follow-up to recovery. L low, U unclear, H high; Hoy overall: L low, M moderate, H high; Y yes, N no.",
+        "Rated by GD and NL independently, with AI assistance and human review (protocol §6 asks for independent human assessment: a deviation); overall ratings on which they differed were arbitrated by CF; for item-level disagreements, the more severe of the two ratings was taken (summary: Table S18).",
+        "Every included cohort (783) is in the workbook sheet TableS23_all_cohorts: the tools GD and NL rated, and for the rest Claude's drafts checked by GD (one person, as protocol §6 requires for studies that appear only in descriptive tables)."
+      ],
+      "csv": "tables/TableS23.csv",
+      "landscape": true,
+      "font": 6.5,
+      "widths": [
+        1.35,
+        2.5,
+        0.65,
+        0.36,
+        0.36,
+        0.36,
+        0.36,
+        0.36,
+        0.36,
+        0.36,
+        0.36,
+        0.36,
+        0.6,
+        0.36,
+        0.36,
+        0.36
+      ],
+      "section_rows": [],
+      "docx": true,
+      "nrow": 172,
+      "ncol": 16
+    },
+    {
+      "type": "table",
+      "id": "TableS24",
+      "part": "supplement",
+      "title": "Table S24. Risk of bias of each cohort in a pooled predictor or dose–response analysis: QUIPS",
+      "footnotes": [
+        "The 18 cohorts (17 studies) in a pooled predictor or dose–response analysis; QUIPS domains (Hayden et al., Ann Intern Med 2013). L low, M moderate, H high, U unclear. Mixed: cohorts of mixed indication, not assignable to one stratum.",
+        "Rated by GD and NL independently, with AI assistance and human review (protocol §6 asks for independent human assessment: a deviation); overall ratings on which they differed were arbitrated by CF; for item-level disagreements, the more severe of the two ratings was taken (summary: Table S18)."
+      ],
+      "csv": "tables/TableS24.csv",
+      "landscape": true,
+      "font": 7,
+      "widths": [
+        1.3,
+        2.6,
+        0.7,
+        0.85,
+        0.85,
+        0.85,
+        0.85,
+        0.85,
+        0.85,
+        0.7
+      ],
+      "section_rows": [],
+      "docx": true,
+      "nrow": 18,
+      "ncol": 10
+    },
+    {
+      "type": "table",
+      "id": "TableS25",
+      "part": "supplement",
+      "title": "Table S25. Risk of bias of the cohorts from randomised trials: RoB 2",
+      "footnotes": [
+        "The 12 cohorts (11 trials) from randomised trials in a pooled analysis. The review uses the arms of these trials as cohorts, so GRADE uses their Hoy overall rating (Table S23); RoB 2 (Sterne et al., BMJ 2019) is recorded because the protocol asks for it for trials. L low, S some concerns, H high.",
+        "Rated by GD and NL independently, with AI assistance and human review (protocol §6 asks for independent human assessment: a deviation); overall ratings on which they differed were arbitrated by CF; for item-level disagreements, the more severe of the two ratings was taken (summary: Table S18)."
+      ],
+      "csv": "tables/TableS25.csv",
+      "landscape": true,
+      "font": 7,
+      "widths": [
+        1.3,
+        2.6,
+        0.7,
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.7
+      ],
+      "section_rows": [],
+      "docx": true,
+      "nrow": 12,
+      "ncol": 9
+    },
+    {
+      "type": "figure",
+      "id": "FigureS1",
+      "part": "supplement",
+      "title": "Figure S1. Predictor domains analysed and reported, by stratum (pre-specified predictor-domain map)",
+      "legend": [
+        "Share of cohorts in each stratum in which the predictor domain was analysed with a reported effect, analysed without a usable effect, unclear, or not analysed (extraction fields dom_*; analysis/09_predictor_domain_map.R)."
+      ],
+      "png": "figures/FigureS1_predictor_domain_map.png",
+      "pdf": "figures/FigureS1_predictor_domain_map.pdf",
+      "width_in": 7,
+      "height_in": 7
+    },
+    {
+      "type": "figure",
+      "id": "FigureS2",
+      "part": "supplement",
+      "title": "Figure S2. Risk of bias of the cohorts in the main analyses (Hoy tool)",
+      "legend": [
+        "Values: Table S18."
+      ],
+      "png": "figures/FigureS2_risk_of_bias_Hoy.png",
+      "pdf": "figures/FigureS2_risk_of_bias_Hoy.pdf",
+      "width_in": 7.5,
+      "height_in": 3.2
+    },
+    {
+      "type": "figure",
+      "id": "FigureS3",
+      "part": "supplement",
+      "title": "Figure S3. Funnel plots of the outcomes with at least 10 cohorts",
+      "legend": [
+        "13 funnel plots drawn by analysis/08_bias_grade.R (metafor; logit proportions or log medians against standard error). Tests and their interpretability: Table S19 — in most sets half or more of the cohorts are at 0% or 100%, so the tests are not interpretable and publication bias was not judged."
+      ],
+      "png": "figures/FigureS3_funnel_plots.png",
+      "pdf": null,
+      "width_in": 7.5,
+      "height_in": 6.4286
+    },
+    {
+      "type": "figure",
+      "id": "FigureS4",
+      "part": "supplement",
+      "title": "Figure S4. Predictors: study estimates behind each pooled value",
+      "legend": [
+        "One panel per exposure–outcome group pooled in the main analysis (Table 4, Figure 5); squares: study estimates, diamond: pooled random-effects estimate."
+      ],
+      "png": "figures/FigureS4_predictors_study_level.png",
+      "pdf": "figures/FigureS4_predictors_study_level.pdf",
+      "width_in": 7.5,
+      "height_in": 8.4123
+    },
+    {
+      "type": "figure",
+      "id": "FigureS5",
+      "part": "supplement",
+      "title": "Figure S5. Recovery: pooled percentages of recovered patients as reported by the cohorts (supplementary analysis, A13)",
+      "legend": [
+        "Values: Table S7. Different cohorts contribute at each time, so the points do not form a curve; the time course is estimated by the Royston–Parmar model (Figure 4)."
+      ],
+      "png": "figures/FigureS5_recovery_reported_percentages.png",
+      "pdf": "figures/FigureS5_recovery_reported_percentages.pdf",
+      "width_in": 6.5,
+      "height_in": 3.8
+    }
+  ]
+}
