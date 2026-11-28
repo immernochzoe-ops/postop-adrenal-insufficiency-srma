@@ -45,11 +45,23 @@ addresses, and `11a_prisma_counts.py` reproduces the flow-diagram counts byte fo
 
 ## Use of artificial intelligence
 
-A large language model (Claude, Anthropic; used through the Claude app between September and November 2026; the configured model at the end of
-the work was Claude Opus 5.5, claude-opus-5-5; the model of each earlier session was not recorded) did the first pass of title and abstract screening, the first passes of full-text screening, the
-pre-extraction and an independent check of the extracted data, draft risk-of-bias judgements, the analysis code and drafting.
-Screening and eligibility decisions, extracted data and risk-of-bias ratings were checked or made by the reviewers, as described in the
-protocol and the deviations list; the guarantor arbitrated every disagreement. The instructions given to the model are in `prompts/`.
+A large language model (Claude, Anthropic; used through the Claude app between September and November 2026; the calibration of the
+first-pass screening used a Claude Sonnet model, and the configured model at the end of the work was Claude Opus 5.5, claude-opus-5-5;
+the model of other sessions was not recorded) did the first pass of title and abstract screening, the first passes of full-text
+screening, the pre-extraction and an independent check of the extracted data, draft risk-of-bias judgements, the digitisation of the
+published Kaplan–Meier curves, the analysis code and drafting.
+Every inclusion decision and every risk-of-bias rating was made or checked by the reviewers, and the guarantor arbitrated every
+disagreement. Most records excluded at title and abstract were excluded by the model alone: the reviewers screened a random sample of
+its exclusions, and where the sample held eligible reports the records it had excluded were re-examined (counts in `results/prisma/`).
+Extracted data were verified as described in the protocol: in the full workflow, every outcome value, every value read from a figure and
+a random 20% of predictor values; in the single-pass tier (studies with descriptive data or event counts only), a random 10% of studies
+and every flagged row. The instructions given to the model are in `prompts/`.
+
+## Changes since first publication
+
+- 28 Nov 2026 (evening): the section on the use of artificial intelligence was made precise (exclusions by the model and the level of
+  human verification of the extracted data); the citation status was corrected; `docs/Protocol_deviations_2026-11-28.md` now records
+  that sections B and C were declared in PROSPERO version 1.5 (published 28 Nov 2026). No data, code or result was changed.
 
 ## Licence
 
@@ -58,6 +70,6 @@ Code: MIT licence (`LICENSE`). Data, documents, tables and figures: Creative Com
 ## Citation
 
 Ding G, Li N, Feng C. Adrenal insufficiency after unilateral adrenalectomy across surgical indications: a systematic review and
-meta-analysis. PROSPERO CRD420261500083. Manuscript submitted.
+meta-analysis. PROSPERO CRD420261500083. Manuscript in preparation.
 
 Questions: please open an issue in this repository.
